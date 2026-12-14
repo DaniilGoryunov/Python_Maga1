@@ -1,0 +1,9 @@
+[
+  {
+    "assignment_id": "assignment-01",
+    "allowed_template": "import sys\nfrom typing import Iterable\n",
+    "requirements": [
+      "Есть функция solve"
+    ]
+  }
+]
