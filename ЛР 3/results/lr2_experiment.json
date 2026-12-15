@@ -1,0 +1,3016 @@
+{
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "seed": 42,
+    "repeats": 3,
+    "n": 3
+  },
+  "corpus": {
+    "submissions": 34,
+    "pairs": 48,
+    "template_only_pairs": 8
+  },
+  "quality": [
+    {
+      "method": "raw",
+      "threshold": 0.333,
+      "tune": {
+        "threshold": 0.3333333333333333,
+        "tp": 14,
+        "fp": 0,
+        "fn": 2,
+        "tn": 8,
+        "undetermined": 0,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.933,
+        "undetermined_share": 0.0
+      },
+      "eval": {
+        "threshold": 0.3333333333333333,
+        "tp": 10,
+        "fp": 0,
+        "fn": 6,
+        "tn": 8,
+        "undetermined": 0,
+        "precision": 1.0,
+        "recall": 0.625,
+        "f1": 0.769,
+        "undetermined_share": 0.0
+      },
+      "eval_errors": [
+        {
+          "pair_id": "p011",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 9 из 81 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p012",
+          "a": "lr2-f3-exact_copy",
+          "b": "lr2-f3-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 9 из 81 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p015",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.174,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "explanation": "Общих 19 из 109 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p016",
+          "a": "lr2-f4-exact_copy",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.174,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "explanation": "Общих 19 из 109 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p027",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.194,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 14 из 72 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p028",
+          "a": "lr2-f7-exact_copy",
+          "b": "lr2-f7-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.194,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 14 из 72 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        }
+      ],
+      "pairs": [
+        {
+          "pair_id": "p001",
+          "a": "lr2-f1-original",
+          "b": "lr2-f1-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 31 из 31 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p002",
+          "a": "lr2-f1-original",
+          "b": "lr2-f1-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              14
+            ]
+          ],
+          "explanation": "Общих 31 из 31 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p003",
+          "a": "lr2-f1-original",
+          "b": "lr2-f1-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.192,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              11
+            ]
+          ],
+          "explanation": "Общих 10 из 52 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p004",
+          "a": "lr2-f1-exact_copy",
+          "b": "lr2-f1-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.192,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              11
+            ]
+          ],
+          "explanation": "Общих 10 из 52 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p005",
+          "a": "lr2-f2-original",
+          "b": "lr2-f2-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 26 из 26 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p006",
+          "a": "lr2-f2-original",
+          "b": "lr2-f2-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              10
+            ]
+          ],
+          "explanation": "Общих 26 из 26 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p007",
+          "a": "lr2-f2-original",
+          "b": "lr2-f2-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.333,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 13 из 39 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p008",
+          "a": "lr2-f2-exact_copy",
+          "b": "lr2-f2-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.333,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 13 из 39 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p009",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              14
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              14
+            ]
+          ],
+          "explanation": "Общих 45 из 45 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p010",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              14
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              15
+            ]
+          ],
+          "explanation": "Общих 45 из 45 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p011",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 9 из 81 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p012",
+          "a": "lr2-f3-exact_copy",
+          "b": "lr2-f3-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 9 из 81 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p013",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              19
+            ]
+          ],
+          "explanation": "Общих 64 из 64 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p014",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              22
+            ]
+          ],
+          "explanation": "Общих 64 из 64 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p015",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.174,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "explanation": "Общих 19 из 109 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p016",
+          "a": "lr2-f4-exact_copy",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.174,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              14,
+              16
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "explanation": "Общих 19 из 109 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p017",
+          "a": "lr2-f5-original",
+          "b": "lr2-f5-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 50 из 50 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p018",
+          "a": "lr2-f5-original",
+          "b": "lr2-f5-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              13
+            ]
+          ],
+          "explanation": "Общих 50 из 50 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p019",
+          "a": "lr2-f5-original",
+          "b": "lr2-f5-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.37,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 27 из 73 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p020",
+          "a": "lr2-f5-exact_copy",
+          "b": "lr2-f5-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.37,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 27 из 73 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p021",
+          "a": "lr2-f6-original",
+          "b": "lr2-f6-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              5
+            ]
+          ],
+          "explanation": "Общих 33 из 33 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p022",
+          "a": "lr2-f6-original",
+          "b": "lr2-f6-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              6
+            ]
+          ],
+          "explanation": "Общих 33 из 33 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p023",
+          "a": "lr2-f6-original",
+          "b": "lr2-f6-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.692,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              5
+            ]
+          ],
+          "explanation": "Общих 27 из 39 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p024",
+          "a": "lr2-f6-exact_copy",
+          "b": "lr2-f6-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.692,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              5
+            ]
+          ],
+          "explanation": "Общих 27 из 39 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p025",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 43 из 43 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p026",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              14
+            ]
+          ],
+          "explanation": "Общих 43 из 43 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p027",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.194,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 14 из 72 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p028",
+          "a": "lr2-f7-exact_copy",
+          "b": "lr2-f7-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.194,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 14 из 72 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p029",
+          "a": "lr2-f8-original",
+          "b": "lr2-f8-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              15
+            ]
+          ],
+          "explanation": "Общих 69 из 69 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p030",
+          "a": "lr2-f8-original",
+          "b": "lr2-f8-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              18
+            ]
+          ],
+          "explanation": "Общих 69 из 69 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p031",
+          "a": "lr2-f8-original",
+          "b": "lr2-f8-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.353,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              15
+            ]
+          ],
+          "explanation": "Общих 36 из 102 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p032",
+          "a": "lr2-f8-exact_copy",
+          "b": "lr2-f8-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.353,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              15
+            ]
+          ],
+          "explanation": "Общих 36 из 102 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p033",
+          "a": "lr2-f1-original",
+          "b": "lr2-f2-original",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.239,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              8
+            ]
+          ],
+          "explanation": "Общих 11 из 46 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p034",
+          "a": "lr2-f1-original",
+          "b": "lr2-f2-rename",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.163,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              8
+            ]
+          ],
+          "explanation": "Общих 8 из 49 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p035",
+          "a": "lr2-f1-reformat",
+          "b": "lr2-f2-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.239,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              8
+            ]
+          ],
+          "explanation": "Общих 11 из 46 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p036",
+          "a": "lr2-f1-rename",
+          "b": "lr2-f2-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.163,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              9
+            ]
+          ],
+          "explanation": "Общих 8 из 49 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p037",
+          "a": "lr2-f3-original",
+          "b": "lr2-f4-original",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.019,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "explanation": "Общих 2 из 107 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p038",
+          "a": "lr2-f3-original",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.009,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ]
+          ],
+          "evidence_b": [
+            [
+              12,
+              12
+            ]
+          ],
+          "explanation": "Общих 1 из 108 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p039",
+          "a": "lr2-f3-reformat",
+          "b": "lr2-f4-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.019,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              9
+            ],
+            [
+              12,
+              12
+            ]
+          ],
+          "explanation": "Общих 2 из 107 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p040",
+          "a": "lr2-f3-rename",
+          "b": "lr2-f4-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.009,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ]
+          ],
+          "evidence_b": [
+            [
+              15,
+              15
+            ]
+          ],
+          "explanation": "Общих 1 из 108 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p041",
+          "a": "lr2-f5-original",
+          "b": "lr2-f6-original",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.317,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ]
+          ],
+          "explanation": "Общих 20 из 63 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p042",
+          "a": "lr2-f5-original",
+          "b": "lr2-f6-rename",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.239,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ]
+          ],
+          "explanation": "Общих 16 из 67 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p043",
+          "a": "lr2-f5-reformat",
+          "b": "lr2-f6-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.317,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ]
+          ],
+          "explanation": "Общих 20 из 63 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p044",
+          "a": "lr2-f5-rename",
+          "b": "lr2-f6-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.239,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              5,
+              6
+            ]
+          ],
+          "explanation": "Общих 16 из 67 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p045",
+          "a": "lr2-f7-original",
+          "b": "lr2-f8-original",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.077,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "explanation": "Общих 8 из 104 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p046",
+          "a": "lr2-f7-original",
+          "b": "lr2-f8-rename",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.047,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "explanation": "Общих 5 из 107 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p047",
+          "a": "lr2-f7-reformat",
+          "b": "lr2-f8-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.077,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              5,
+              5
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "explanation": "Общих 8 из 104 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p048",
+          "a": "lr2-f7-rename",
+          "b": "lr2-f8-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.047,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              6,
+              6
+            ],
+            [
+              11,
+              13
+            ]
+          ],
+          "explanation": "Общих 5 из 107 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        }
+      ]
+    },
+    {
+      "method": "normalized",
+      "threshold": 1.0,
+      "tune": {
+        "threshold": 1.0,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "undetermined": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "undetermined_share": 0.0
+      },
+      "eval": {
+        "threshold": 1.0,
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "undetermined": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "undetermined_share": 0.0
+      },
+      "eval_errors": [],
+      "pairs": [
+        {
+          "pair_id": "p001",
+          "a": "lr2-f1-original",
+          "b": "lr2-f1-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 31 из 31 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p002",
+          "a": "lr2-f1-original",
+          "b": "lr2-f1-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              14
+            ]
+          ],
+          "explanation": "Общих 31 из 31 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p003",
+          "a": "lr2-f1-original",
+          "b": "lr2-f1-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 31 из 31 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p004",
+          "a": "lr2-f1-exact_copy",
+          "b": "lr2-f1-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 31 из 31 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p005",
+          "a": "lr2-f2-original",
+          "b": "lr2-f2-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 26 из 26 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p006",
+          "a": "lr2-f2-original",
+          "b": "lr2-f2-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              10
+            ]
+          ],
+          "explanation": "Общих 26 из 26 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p007",
+          "a": "lr2-f2-original",
+          "b": "lr2-f2-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 26 из 26 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p008",
+          "a": "lr2-f2-exact_copy",
+          "b": "lr2-f2-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              9
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 26 из 26 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p009",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              14
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              14
+            ]
+          ],
+          "explanation": "Общих 41 из 41 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p010",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              14
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              15
+            ]
+          ],
+          "explanation": "Общих 41 из 41 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p011",
+          "a": "lr2-f3-original",
+          "b": "lr2-f3-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              14
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              14
+            ]
+          ],
+          "explanation": "Общих 41 из 41 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p012",
+          "a": "lr2-f3-exact_copy",
+          "b": "lr2-f3-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              14
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              14
+            ]
+          ],
+          "explanation": "Общих 41 из 41 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p013",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              19
+            ]
+          ],
+          "explanation": "Общих 59 из 59 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p014",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              22
+            ]
+          ],
+          "explanation": "Общих 59 из 59 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p015",
+          "a": "lr2-f4-original",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              19
+            ]
+          ],
+          "explanation": "Общих 59 из 59 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p016",
+          "a": "lr2-f4-exact_copy",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              19
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              19
+            ]
+          ],
+          "explanation": "Общих 59 из 59 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p017",
+          "a": "lr2-f5-original",
+          "b": "lr2-f5-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 45 из 45 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p018",
+          "a": "lr2-f5-original",
+          "b": "lr2-f5-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              13
+            ]
+          ],
+          "explanation": "Общих 45 из 45 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p019",
+          "a": "lr2-f5-original",
+          "b": "lr2-f5-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 45 из 45 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p020",
+          "a": "lr2-f5-exact_copy",
+          "b": "lr2-f5-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              12
+            ]
+          ],
+          "explanation": "Общих 45 из 45 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p021",
+          "a": "lr2-f6-original",
+          "b": "lr2-f6-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              5
+            ]
+          ],
+          "explanation": "Общих 30 из 30 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p022",
+          "a": "lr2-f6-original",
+          "b": "lr2-f6-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              6
+            ]
+          ],
+          "explanation": "Общих 30 из 30 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p023",
+          "a": "lr2-f6-original",
+          "b": "lr2-f6-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              5
+            ]
+          ],
+          "explanation": "Общих 30 из 30 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p024",
+          "a": "lr2-f6-exact_copy",
+          "b": "lr2-f6-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "tune",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              5
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              5
+            ]
+          ],
+          "explanation": "Общих 30 из 30 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p025",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 34 из 34 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p026",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              14
+            ]
+          ],
+          "explanation": "Общих 34 из 34 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p027",
+          "a": "lr2-f7-original",
+          "b": "lr2-f7-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 34 из 34 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p028",
+          "a": "lr2-f7-exact_copy",
+          "b": "lr2-f7-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              13
+            ]
+          ],
+          "explanation": "Общих 34 из 34 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p029",
+          "a": "lr2-f8-original",
+          "b": "lr2-f8-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "exact_copy",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              15
+            ]
+          ],
+          "explanation": "Общих 61 из 61 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p030",
+          "a": "lr2-f8-original",
+          "b": "lr2-f8-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "reformat",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              18
+            ]
+          ],
+          "explanation": "Общих 61 из 61 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p031",
+          "a": "lr2-f8-original",
+          "b": "lr2-f8-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              15
+            ]
+          ],
+          "explanation": "Общих 61 из 61 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p032",
+          "a": "lr2-f8-exact_copy",
+          "b": "lr2-f8-rename",
+          "assignment_id": "assignment-02",
+          "kind": "rename",
+          "derivation_relation": true,
+          "template_only": false,
+          "split": "eval",
+          "score": 1.0,
+          "status": "ok",
+          "evidence_a": [
+            [
+              1,
+              15
+            ]
+          ],
+          "evidence_b": [
+            [
+              1,
+              15
+            ]
+          ],
+          "explanation": "Общих 61 из 61 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения."
+        },
+        {
+          "pair_id": "p033",
+          "a": "lr2-f1-original",
+          "b": "lr2-f2-original",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.357,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 15 из 42 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p034",
+          "a": "lr2-f1-original",
+          "b": "lr2-f2-rename",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.357,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 15 из 42 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p035",
+          "a": "lr2-f1-reformat",
+          "b": "lr2-f2-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.357,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ]
+          ],
+          "explanation": "Общих 15 из 42 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p036",
+          "a": "lr2-f1-rename",
+          "b": "lr2-f2-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "tune",
+          "score": 0.357,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              10
+            ]
+          ],
+          "explanation": "Общих 15 из 42 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p037",
+          "a": "lr2-f3-original",
+          "b": "lr2-f4-original",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "explanation": "Общих 10 из 90 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p038",
+          "a": "lr2-f3-original",
+          "b": "lr2-f4-rename",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "explanation": "Общих 10 из 90 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p039",
+          "a": "lr2-f3-reformat",
+          "b": "lr2-f4-exact_copy",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              8,
+              9
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "explanation": "Общих 10 из 90 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p040",
+          "a": "lr2-f3-rename",
+          "b": "lr2-f4-reformat",
+          "assignment_id": "assignment-01",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": true,
+          "split": "eval",
+          "score": 0.111,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              9,
+              10
+            ],
+            [
+              15,
+              19
+            ]
+          ],
+          "explanation": "Общих 10 из 90 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [(1, 5)])."
+        },
+        {
+          "pair_id": "p041",
+          "a": "lr2-f5-original",
+          "b": "lr2-f6-original",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.316,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ]
+          ],
+          "explanation": "Общих 18 из 57 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p042",
+          "a": "lr2-f5-original",
+          "b": "lr2-f6-rename",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.316,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ]
+          ],
+          "explanation": "Общих 18 из 57 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p043",
+          "a": "lr2-f5-reformat",
+          "b": "lr2-f6-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.316,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              9
+            ],
+            [
+              11,
+              11
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ]
+          ],
+          "explanation": "Общих 18 из 57 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p044",
+          "a": "lr2-f5-rename",
+          "b": "lr2-f6-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "tune",
+          "score": 0.316,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              8
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "evidence_b": [
+            [
+              5,
+              6
+            ]
+          ],
+          "explanation": "Общих 18 из 57 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p045",
+          "a": "lr2-f7-original",
+          "b": "lr2-f8-original",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.218,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "explanation": "Общих 17 из 78 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p046",
+          "a": "lr2-f7-original",
+          "b": "lr2-f8-rename",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.218,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "explanation": "Общих 17 из 78 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p047",
+          "a": "lr2-f7-reformat",
+          "b": "lr2-f8-exact_copy",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.218,
+          "status": "ok",
+          "evidence_a": [
+            [
+              9,
+              13
+            ]
+          ],
+          "evidence_b": [
+            [
+              4,
+              5
+            ],
+            [
+              8,
+              12
+            ],
+            [
+              14,
+              14
+            ]
+          ],
+          "explanation": "Общих 17 из 78 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        },
+        {
+          "pair_id": "p048",
+          "a": "lr2-f7-rename",
+          "b": "lr2-f8-reformat",
+          "assignment_id": "assignment-02",
+          "kind": "independent",
+          "derivation_relation": false,
+          "template_only": false,
+          "split": "eval",
+          "score": 0.218,
+          "status": "ok",
+          "evidence_a": [
+            [
+              8,
+              12
+            ]
+          ],
+          "evidence_b": [
+            [
+              5,
+              6
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "explanation": "Общих 17 из 78 токеновых n-грамм. Сходство — повод для ручного разбора, а не доказательство нарушения. Строки разрешённого шаблона исключены из сравнения (a: [(1, 5)], b: [])."
+        }
+      ]
+    }
+  ],
+  "candidate_filtering": [
+    {
+      "max_df": 1.0,
+      "index_versions": {
+        "assignment-01": "d98ea9d99473",
+        "assignment-02": "29c94842218e"
+      },
+      "reference_pairs": 108,
+      "candidate_recall": 1.0,
+      "full": {
+        "comparisons": 540,
+        "seconds": 0.0193345999578014
+      },
+      "index": {
+        "comparisons": 540,
+        "seconds": 0.01814970001578331
+      },
+      "speedup": 1.07
+    },
+    {
+      "max_df": 0.5,
+      "index_versions": {
+        "assignment-01": "ebc1b495a617",
+        "assignment-02": "2f85d6adc756"
+      },
+      "reference_pairs": 108,
+      "candidate_recall": 1.0,
+      "full": {
+        "comparisons": 540,
+        "seconds": 0.01717490004375577
+      },
+      "index": {
+        "comparisons": 236,
+        "seconds": 0.008475199923850596
+      },
+      "speedup": 2.03
+    }
+  ],
+  "template_ablation": [
+    {
+      "pair_id": "p033",
+      "a": "lr2-f1-original",
+      "b": "lr2-f2-original",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.239,
+      "score_template_included": 0.547,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": true
+    },
+    {
+      "pair_id": "p034",
+      "a": "lr2-f1-original",
+      "b": "lr2-f2-rename",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.163,
+      "score_template_included": 0.481,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": true
+    },
+    {
+      "pair_id": "p035",
+      "a": "lr2-f1-reformat",
+      "b": "lr2-f2-exact_copy",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.239,
+      "score_template_included": 0.547,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": true
+    },
+    {
+      "pair_id": "p036",
+      "a": "lr2-f1-rename",
+      "b": "lr2-f2-reformat",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.163,
+      "score_template_included": 0.487,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": true
+    },
+    {
+      "pair_id": "p037",
+      "a": "lr2-f3-original",
+      "b": "lr2-f4-original",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.019,
+      "score_template_included": 0.232,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": false
+    },
+    {
+      "pair_id": "p038",
+      "a": "lr2-f3-original",
+      "b": "lr2-f4-rename",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.009,
+      "score_template_included": 0.223,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": false
+    },
+    {
+      "pair_id": "p039",
+      "a": "lr2-f3-reformat",
+      "b": "lr2-f4-exact_copy",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.019,
+      "score_template_included": 0.232,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": false
+    },
+    {
+      "pair_id": "p040",
+      "a": "lr2-f3-rename",
+      "b": "lr2-f4-reformat",
+      "method": "raw",
+      "threshold": 0.333,
+      "score_template_excluded": 0.009,
+      "score_template_included": 0.223,
+      "false_positive_with_exclusion": false,
+      "false_positive_without_exclusion": false
+    }
+  ],
+  "scale": [
+    {
+      "records": 100,
+      "repeats": 3,
+      "features_s_median": 0.0126,
+      "index_build_s_median": 0.0025,
+      "topk_full_s_median": 0.0306,
+      "topk_index_s_median": 0.0153,
+      "full_comparisons_median": 994,
+      "index_comparisons_median": 443,
+      "peak_memory_mb": 1.3
+    },
+    {
+      "records": 1000,
+      "repeats": 3,
+      "features_s_median": 0.1138,
+      "index_build_s_median": 0.0243,
+      "topk_full_s_median": 0.3109,
+      "topk_index_s_median": 0.1559,
+      "full_comparisons_median": 10078,
+      "index_comparisons_median": 4564,
+      "peak_memory_mb": 15.25
+    },
+    {
+      "records": 5000,
+      "repeats": 3,
+      "features_s_median": 0.5818,
+      "index_build_s_median": 0.1222,
+      "topk_full_s_median": 1.5719,
+      "topk_index_s_median": 0.7803,
+      "full_comparisons_median": 49994,
+      "index_comparisons_median": 22657,
+      "peak_memory_mb": 73.76
+    }
+  ]
+}

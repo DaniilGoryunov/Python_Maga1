@@ -1,0 +1,6 @@
+{
+  "demo-student-01": {"user_id": "student-01", "role": "student"},
+  "demo-student-02": {"user_id": "student-02", "role": "student"},
+  "demo-teacher-01": {"user_id": "teacher-01", "role": "teacher"},
+  "demo-teacher-02": {"user_id": "teacher-02", "role": "teacher"}
+}

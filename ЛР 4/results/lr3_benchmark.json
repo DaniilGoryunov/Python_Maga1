@@ -1,0 +1,58 @@
+{
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-10-10.0.19045-SP0"
+  },
+  "rows": [
+    {
+      "load": "io",
+      "concurrency_limit": 1,
+      "pool": "-",
+      "jobs": 20,
+      "repeats": 3,
+      "wall_s_median": 1.596,
+      "throughput_jobs_s_median": 12.53,
+      "errors_median": 0
+    },
+    {
+      "load": "io",
+      "concurrency_limit": 3,
+      "pool": "-",
+      "jobs": 20,
+      "repeats": 3,
+      "wall_s_median": 0.869,
+      "throughput_jobs_s_median": 23.024,
+      "errors_median": 0
+    },
+    {
+      "load": "cpu",
+      "concurrency_limit": 1,
+      "pool": "-",
+      "jobs": 20,
+      "repeats": 3,
+      "wall_s_median": 1.026,
+      "throughput_jobs_s_median": 19.496,
+      "errors_median": 0
+    },
+    {
+      "load": "cpu",
+      "concurrency_limit": 3,
+      "pool": "thread",
+      "jobs": 20,
+      "repeats": 3,
+      "wall_s_median": 1.024,
+      "throughput_jobs_s_median": 19.529,
+      "errors_median": 0
+    },
+    {
+      "load": "cpu",
+      "concurrency_limit": 3,
+      "pool": "process",
+      "jobs": 20,
+      "repeats": 3,
+      "wall_s_median": 0.851,
+      "throughput_jobs_s_median": 23.507,
+      "errors_median": 0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "assignment_id": "assignment-01",
+    "teacher_id": "teacher-01",
+    "allowed_template": "import sys\nfrom typing import Iterable\n",
+    "requirements": ["Есть функция solve"]
+  },
+  {
+    "assignment_id": "assignment-02",
+    "teacher_id": "teacher-02",
+    "allowed_template": "",
+    "requirements": ["Есть функция solve"]
+  }
+]

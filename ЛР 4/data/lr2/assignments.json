@@ -1,0 +1,16 @@
+[
+  {
+    "assignment_id": "assignment-01",
+    "allowed_template": "from typing import Iterable\n\n\ndef read_input() -> list[int]:\n    return [int(x) for x in input().split()]\n",
+    "requirements": [
+      "Есть функция solve"
+    ]
+  },
+  {
+    "assignment_id": "assignment-02",
+    "allowed_template": "import sys\n\n\ndef read_text() -> str:\n    return sys.stdin.read()\n",
+    "requirements": [
+      "Есть функция solve"
+    ]
+  }
+]

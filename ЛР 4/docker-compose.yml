@@ -1,0 +1,42 @@
+name: school-lab4
+
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: school
+      POSTGRES_DB: school
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?задайте POSTGRES_PASSWORD в .env}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U school -d school"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SCHOOL_DATABASE_URL: postgresql+psycopg://school:${POSTGRES_PASSWORD}@db:5432/school
+      SCHOOL_AUTH_TOKENS: ${SCHOOL_AUTH_TOKENS:?задайте SCHOOL_AUTH_TOKENS в .env}
+      SCHOOL_CREATE_SCHEMA: "0"
+      SCHOOL_POOL: process
+      SCHOOL_CONCURRENCY_LIMIT: "3"
+      SCHOOL_QUEUE_LIMIT: "20"
+      SCHOOL_MAX_ATTEMPTS: "3"
+      SCHOOL_CRASH_POINT: ${SCHOOL_CRASH_POINT:-}
+    ports:
+      - "${API_PORT:-8040}:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health/ready')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    restart: "no"
+
+volumes:
+  pgdata:
